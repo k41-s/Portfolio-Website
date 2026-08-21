@@ -8,10 +8,9 @@
     <link rel="stylesheet" href="./CSS/pages/home.css"/>
 </head>
 <body data-current-page="home">
-
-    <div id="navbar-placeholder"></div>
-
     <main class="scaffold-content">
+        <div id="navbar-placeholder"></div>
+
         <div class="hero-section">
             <img class="hero-bg-img" src="./Images/HeroBackground.png" alt="Hero Background">
 
@@ -34,7 +33,32 @@
             </div>
         </div>
 
-        <div class="about"></div>
+        <div class="projects-section">
+            <a class="title-large" href="./projects.html">My Projects</a>
+
+            <section class="main-project-card">
+                <img class="CBFaderControl-img" src="./Images/CBFaderControl-main.png" alt="CBFaderControl Project Image">
+                <h3 class="project-title">CBFaderControl</h3>
+                <p class="body-large">
+                    CBFaderControl is a VST3 audio plugin engineered for digital automation and tactile control of CB Electronics XPatch analogue routing systems directly within any DAW.
+                    Utilising bidirectional OSC communication, it manages up to 32 channels with precision gain control, stereo pairing, VCA grouping hierarchies, and custom parameter masking.
+                    Equipped with drag-and-drop layout customisation, multi-instance slot ownership, and granular preset recall, it delivers an intuitive workflow for modern mixing environments.
+                </p>
+            </section>
+
+            <section class="second-project-card">
+                <img class="GigConnect-gif" src="./GIFs/GigConnect-homepage-clip.gif" alt="GigConnect Project Gif">
+                <div class="second-project-desc">
+                    <h3 class="project-title">GigConnect</h3>
+                    <p class="body-large">
+                        I was the mobile developer in a team of 3 that created a mobile application called GigConnect,
+                        which is a mobile application designed to connect musicians with local gigs and events. 
+                        It allows users to create profiles, showcase their musical talents, and find performance opportunities in their area. 
+                        The app features a user-friendly interface, with intuitive swipe-based matching, and a messaging system for direct communication between musicians and venues.
+                    </p>
+                </div>
+            </section>
+        </div>
     </main>
 
     <script src="./JS/script.js"></script>

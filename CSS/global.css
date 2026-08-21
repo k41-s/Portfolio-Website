@@ -69,11 +69,23 @@ body, html {
     background-color: var(--color-secondary);
     display: flex;
     align-items: center;
-    position: fixed;
     top: 0;
     width: 100%;
     z-index: 100;
-    transition: background-color 0.3s;
+    transition: background-color 0.3s, transform 0.3s ease-in-out;
+    pointer-events: auto;
+}
+
+.top-bar.nav-hidden {
+    transform: translateY(-100%);
+    background-color: transparent;
+}
+
+#navbar-placeholder {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    pointer-events: none;
 }
 
 .tab-row {
@@ -112,15 +124,31 @@ body, html {
 
 /* --- Scaffold Content Area --- */
 .scaffold-content {
-    margin-top: var(--topbar-height);
-    height: calc(100vh - var(--topbar-height));
+    margin-top: 0;
+    height: 100vh;
+    padding-top: 0;
     overflow-y: auto;
+    scrollbar-color: #555555 transparent;
+    scrollbar-width: thin;
 }
 
-/* 
- * Typography mapped to Material 3 Defaults 
- * 1rem = 16px 
- */
+.scaffold-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scaffold-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scaffold-content::-webkit-scrollbar-thumb {
+    background-color: #555555; 
+    border-radius: 4px;
+}
+
+.scaffold-content::-webkit-scrollbar-thumb:hover {
+    background-color: #777777; 
+}
+
 .headline-medium {
     font-size: 1.75rem; /* 28sp */
     font-weight: 400; /* Normal */
